@@ -1,0 +1,9 @@
+spring:
+  config:
+    import: optional:file:.env[.properties]
+  application:
+    name: train-tracker
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/traintracker}
+    username: ${DB_USER:traintracker}
+    password: ${DB_PASSWORD}
